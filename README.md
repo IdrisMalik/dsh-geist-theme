@@ -8,14 +8,15 @@ light and dark appearances.
 
 Requires DSH `^0.3.0-rc.2`. No dependencies and no build step.
 
-1. In **Plugins**, turn on **Custom plugin indexes** under
-   **Experimental plugins**.
-2. Open the **Discover** tab, choose **Add index source**, and enter
-   `https://raw.githubusercontent.com/IdrisMalik/dsh-geist-theme/main/index.json`.
-3. Select **Geist Theme** and confirm **Install**.
+In **Plugins**, choose **Add plugin** and enter
+`github:IdrisMalik/dsh-geist-theme`, or run:
 
-You can also add the plugin directly: **Plugins** > **Add plugin** with
-`github:IdrisMalik/dsh-geist-theme`.
+```sh
+dsh plugin --profile web add github:IdrisMalik/dsh-geist-theme
+```
+
+Geist Theme is a DSH plugin listed on GitHub under the
+[`dsh-plugin`](https://github.com/topics/dsh-plugin) topic.
 
 ## Use
 
