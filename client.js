@@ -40,7 +40,7 @@ window.__ModuleLoader__.load({
       '--dsw-alias-border-selected': T('#a8a8a8', '#878787'),
       '--dsw-alias-border-inverted': T('#00000014', '#ffffff24'),
       '--dsw-alias-border-inverted2': T('#00000014', '#ffffff24'),
-      '--dsw-alias-appearance-selected-border': T('#a8a8a8', '#878787'),
+      '--dsw-alias-appearance-selected-border': T('#737373', '#878787'),
       '--dsw-alias-appearance-selected-fill': T('#f2f2f2', '#1f1f1f'),
 
       '--dsw-alias-brand-primary': T('#171717', '#ededed'),
@@ -99,7 +99,7 @@ window.__ModuleLoader__.load({
       '--dsw-alias-label-shimmer': T('rgba(23, 23, 23, 0.3)', 'rgba(237, 237, 237, 0.45)'),
       '--dsw-alias-label-deep-diving': T('#005ff2', '#47a8ff'),
       '--dsw-alias-label-deep-diving-shimmer': T('#48aeff', '#0090ff'),
-      '--dsw-alias-link': T('#006bff', '#47a8ff'),
+      '--dsw-alias-link': T('#0059ec', '#47a8ff'),
       '--dsw-alias-menu-icon': T('#4d4d4d', '#a0a0a0'),
       // Solid Geist menus (no translucency): white in light, gray-100 in dark.
       '--dsw-alias-menu-group-header-fill': T('#fafafa', '#000000'),
@@ -405,7 +405,7 @@ window.__ModuleLoader__.load({
       let id = 'en';
       try {
         const snap = localeService && (localeService.getLocale ? localeService.getLocale() : localeService.getSnapshot ? localeService.getSnapshot() : undefined);
-        const raw = typeof snap === 'string' ? snap : snap && (snap.id || snap.locale || snap.language);
+        const raw = typeof snap === 'string' ? snap : snap && (snap.active || snap.id || snap.locale || snap.language);
         if (typeof raw === 'string' && raw.toLowerCase().startsWith('zh')) id = 'zh';
       } catch { /* fall back to English */ }
       return COPY[id];

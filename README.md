@@ -43,10 +43,10 @@ font size and font family configured in Settings.
 
 ## Accessibility
 
-Text color pairs meet WCAG AA (4.5:1) in both appearances. The focus
-ring meets the 3:1 non-text criterion on every surface. The switch is
-a native control named by its visible title and described by its
-visible text.
+The switch is a native keyboard-operable control named by its visible
+title and described by its visible text. The DSH Web smoke test checks
+at least 4.5:1 for light-mode source links and 3:1 for the selected
+appearance outline. It is not a full accessibility audit of DSH.
 
 ## Compatibility and scope
 
@@ -58,6 +58,19 @@ falls back gracefully; rendering is unaffected.
 Two behaviors to know: Geist Sans and Geist Mono are used when
 installed locally (otherwise Inter or system fonts apply), and the
 on/off choice is saved per browser.
+
+## Development checks
+
+With DSH 0.3.0-rc.2, pnpm, and Node installed, run the browser smoke test
+using a disposable DSH Web profile. It checks the packaged install,
+English-to-Chinese switching, contrast, and keyboard toggle persistence.
+No API key is needed.
+
+```sh
+python -m pip install playwright==1.62.0
+python -m playwright install --only-shell chromium
+python tests/smoke.py
+```
 
 ## License
 
