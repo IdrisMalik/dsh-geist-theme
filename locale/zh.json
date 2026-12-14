@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Geist 主题",
+    "description": "Geist 主题将 Vercel 的 Geist 设计系统带入 DSH：色板、字体排印、圆角、分层阴影与交互状态，支持浅色与深色。在“设置 > Geist 主题”中管理，设置保存在当前浏览器中。适用于浅色、深色与跟随系统外观。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

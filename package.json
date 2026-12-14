@@ -1,0 +1,37 @@
+{
+  "name": "dsh-geist-theme",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The Geist design system as a native DSH theme: palette, typography, radii, shadows, and interaction states for light and dark.",
+  "license": "MIT",
+  "author": "Idris Malik",
+  "homepage": "https://github.com/IdrisMalik/dsh-geist-theme#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IdrisMalik/dsh-geist-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/IdrisMalik/dsh-geist-theme/issues"
+  },
+  "keywords": ["dsh", "dsh-plugin", "theme", "geist", "design-system"],
+  "engines": { "dsh": "^0.3.0-rc.2" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: geist-theme
+      name: 'dsh-geist-theme'
+      config: {}

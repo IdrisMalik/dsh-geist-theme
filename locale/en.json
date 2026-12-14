@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Geist Theme",
+    "description": "Geist Theme brings Vercel's Geist design system to DSH: palette, typography, radii, layered shadows, and interaction states in light and dark. Manage it in Settings > Geist Theme, saved in this browser. Works with Light, Dark, and System appearances.",
+    "detail": "docs/DETAIL.md"
+  }
+}
