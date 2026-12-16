@@ -50,6 +50,18 @@
       },
       "versions": [
         {
+          "version": "1.0.1",
+          "publishTimestamp": 1797393106,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/IdrisMalik/dsh-geist-theme",
+            "commit": "cc9ee48ddacfcf46360016e2ef6ffbbfa7a9c8b6"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
+        {
           "version": "1.0.0",
           "publishTimestamp": 1797273898,
           "source": {
