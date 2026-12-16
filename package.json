@@ -1,6 +1,6 @@
 {
   "name": "dsh-geist-theme",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "The Geist design system as a native DSH theme: palette, typography, radii, shadows, and interaction states for light and dark.",
   "license": "MIT",
